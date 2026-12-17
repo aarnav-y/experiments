@@ -1,0 +1,33 @@
+
+body {
+    border: 2px solid gray;
+    padding: 10px;
+}
+
+h1 {
+    background: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    background: lightblue;
+    padding: 8px;
+    float: left;
+    margin: 3px;
+}
+
+.items {
+    clear: both;
+}
+
+.items a {
+    background: lightgreen;
+    padding: 8px;
+    float: left;
+    margin: 3px;
+}
+
+nav {
+    display: block;
+}
