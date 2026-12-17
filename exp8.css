@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    padding: 30px;
+}
+
+.card {
+    width: 170px;
+    padding: 15px;
+    margin: 5px;
+    text-align: center;
+    box-shadow: 0 2px 5px gray;
+}
+
+.circle {
+    background: blue;
+    color: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card p {
+    font-size: 11px;
+}
